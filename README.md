@@ -3,7 +3,7 @@
 Install necessary models:
 ```
 mxbai-embed-large
-gemma3:2b
+gemma3:4b
 gpt-oss:20b
 ```
 
