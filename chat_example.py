@@ -1,6 +1,6 @@
 from langchain_ollama import ChatOllama
 
-llm = ChatOllama(model="gemma3:2b", temperature=0)
+llm = ChatOllama(model="gemma3:4b", temperature=0)
 messages = [
     (
         "system",
